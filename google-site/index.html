@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AssetFund.co.uk | Specialist Asset Finance Broker for UK Businesses</title>
+    <meta name="description" content="AssetFund provides expert asset finance solutions for UK SMEs. Equipment finance, machinery finance, fleet finance, hire purchase and leasing options tailored to your business needs.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header */
+        header { background: #1e3a5f; color: white; padding: 15px 0; position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .header-content { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 28px; font-weight: bold; }
+        .logo span { color: #4ecdc4; }
+        nav ul { display: flex; list-style: none; gap: 30px; }
+        nav a { color: white; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        nav a:hover { color: #4ecdc4; }
+        .cta-button { background: #4ecdc4; color: #1e3a5f; padding: 12px 25px; border-radius: 5px; font-weight: bold; }
+        .cta-button:hover { background: #3dbdb5; }
+        
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%); color: white; padding: 150px 0 100px; margin-top: 60px; }
+        .hero h1 { font-size: 48px; margin-bottom: 20px; }
+        .hero p { font-size: 20px; margin-bottom: 30px; max-width: 600px; }
+        .hero-buttons { display: flex; gap: 20px; }
+        .btn-primary { background: #4ecdc4; color: #1e3a5f; padding: 15px 35px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: transform 0.3s; }
+        .btn-primary:hover { transform: translateY(-2px); }
+        .btn-secondary { border: 2px solid white; color: white; padding: 15px 35px; border-radius: 5px; text-decoration: none; font-weight: bold; }
+        .btn-secondary:hover { background: white; color: #1e3a5f; }
+        
+        /* Stats Bar */
+        .stats { background: #f8f9fa; padding: 40px 0; }
+        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; text-align: center; }
+        .stat-item h3 { font-size: 42px; color: #1e3a5f; }
+        .stat-item p { color: #666; }
+        
+        /* Services Section */
+        .services { padding: 80px 0; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 36px; color: #1e3a5f; margin-bottom: 10px; }
+        .section-title p { color: #666; font-size: 18px; }
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .service-card { background: white; border-radius: 10px; padding: 30px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-card h3 { color: #1e3a5f; margin-bottom: 15px; font-size: 22px; }
+        .service-card p { color: #666; margin-bottom: 20px; }
+        .service-card a { color: #4ecdc4; text-decoration: none; font-weight: bold; }
+        
+        /* About Section */
+        .about { background: #1e3a5f; color: white; padding: 80px 0; }
+        .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .about h2 { font-size: 36px; margin-bottom: 20px; }
+        .about p { margin-bottom: 20px; opacity: 0.9; }
+        .about ul { list-style: none; }
+        .about li { padding: 10px 0; padding-left: 30px; position: relative; }
+        .about li::before { content: "✓"; position: absolute; left: 0; color: #4ecdc4; font-weight: bold; }
+        
+        /* Why Choose Us */
+        .why-us { padding: 80px 0; background: #f8f9fa; }
+        .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+        .why-item { text-align: center; padding: 30px; }
+        .why-item .icon { font-size: 48px; margin-bottom: 20px; }
+        .why-item h4 { color: #1e3a5f; margin-bottom: 10px; }
+        
+        /* Industries */
+        .industries { padding: 80px 0; }
+        .industries-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+        .industry-card { background: #f8f9fa; padding: 25px; text-align: center; border-radius: 10px; transition: all 0.3s; }
+        .industry-card:hover { background: #1e3a5f; color: white; }
+        .industry-card .icon { font-size: 36px; margin-bottom: 10px; }
+        
+        /* Process */
+        .process { background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%); color: white; padding: 80px 0; }
+        .process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+        .step { text-align: center; padding: 30px; }
+        .step-number { width: 60px; height: 60px; background: #4ecdc4; color: #1e3a5f; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin: 0 auto 20px; }
+        .step h4 { margin-bottom: 10px; }
+        
+        /* Testimonials */
+        .testimonials { padding: 80px 0; }
+        .testimonial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .testimonial { background: #f8f9fa; padding: 30px; border-radius: 10px; border-left: 4px solid #4ecdc4; }
+        .testimonial p { font-style: italic; margin-bottom: 20px; }
+        .testimonial-author { font-weight: bold; color: #1e3a5f; }
+        .testimonial-company { color: #666; font-size: 14px; }
+        
+        /* Resources */
+        .resources { background: #f8f9fa; padding: 80px 0; }
+        .resources-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .resource-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+        .resource-card img { width: 100%; height: 200px; object-fit: cover; background: #1e3a5f; }
+        .resource-card-content { padding: 25px; }
+        .resource-card h4 { color: #1e3a5f; margin-bottom: 10px; }
+        .resource-card p { color: #666; margin-bottom: 15px; font-size: 14px; }
+        .resource-card a { color: #4ecdc4; text-decoration: none; font-weight: bold; }
+        
+        /* Contact Section */
+        .contact { padding: 80px 0; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .contact-form input, .contact-form select, .contact-form textarea { width: 100%; padding: 15px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px; }
+        .contact-form button { background: #1e3a5f; color: white; padding: 15px 40px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; transition: background 0.3s; }
+        .contact-form button:hover { background: #2d5a87; }
+        .contact-info h3 { color: #1e3a5f; margin-bottom: 20px; }
+        .contact-info p { margin-bottom: 15px; }
+        .contact-info .info-item { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+        
+        /* Footer */
+        footer { background: #1e3a5f; color: white; padding: 60px 0 30px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+        .footer-section h4 { margin-bottom: 20px; color: #4ecdc4; }
+        .footer-section ul { list-style: none; }
+        .footer-section li { margin-bottom: 10px; }
+        .footer-section a { color: rgba(255,255,255,0.8); text-decoration: none; }
+        .footer-section a:hover { color: #4ecdc4; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.2); padding-top: 30px; display: flex; justify-content: space-between; align-items: center; }
+        .footer-bottom p { opacity: 0.8; }
+        .social-links { display: flex; gap: 20px; }
+        .social-links a { color: white; font-size: 20px; }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .stats-grid, .services-grid, .why-grid, .process-steps, .testimonial-grid, .resources-grid { grid-template-columns: 1fr; }
+            .industries-grid { grid-template-columns: repeat(2, 1fr); }
+            .about-content, .contact-grid, .footer-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 32px; }
+            nav ul { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Asset<span>Fund</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#industries">Industries</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#contact" class="cta-button">Get a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Unlock Your Business Potential<br>with Smart Asset Finance</h1>
+            <p>Specialist asset finance solutions for UK businesses. From equipment and machinery to vehicle fleets – we help you acquire the assets you need without depleting your working capital.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Get Your Free Quote</a>
+                <a href="#services" class="btn-secondary">Explore Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>£50M+</h3>
+                    <p>Assets Financed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>2,500+</h3>
+                    <p>Businesses Helped</p>
+                </div>
+                <div class="stat-item">
+                    <h3>98%</h3>
+                    <p>Approval Rate</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24hrs</h3>
+                    <p>Average Decision Time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Asset Finance Solutions</h2>
+                <p>Flexible funding options tailored to your business requirements</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>🏭 Equipment Finance</h3>
+                    <p>Fund essential equipment purchases without large upfront costs. Spread payments over 1-7 years while using the equipment from day one.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>⚙️ Machinery Finance</h3>
+                    <p>Specialist financing for manufacturing machinery, CNC equipment, production lines, and industrial equipment of all types.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>🚛 Fleet Finance</h3>
+                    <p>Build or expand your vehicle fleet with competitive finance packages. Cars, vans, HGVs, and specialist vehicles covered.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>📋 Hire Purchase</h3>
+                    <p>Own your assets outright at the end of the agreement. Fixed monthly payments with a final balloon payment option available.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>🔄 Leasing Solutions</h3>
+                    <p>Operating and finance leases to suit your business model. Keep equipment up-to-date with flexible upgrade options.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>💰 Asset Refinancing</h3>
+                    <p>Release capital tied up in existing assets. Use your owned equipment as security to fund business growth and opportunities.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div>
+                    <h2>Why Partner with AssetFund?</h2>
+                    <p>AssetFund is a specialist asset finance broker dedicated to helping UK businesses grow through smart financing solutions. With access to over 50 lenders and decades of combined experience, we find the right funding for your specific needs.</p>
+                    <p>We understand that every business is different. Whether you're a startup looking to acquire your first piece of equipment or an established manufacturer expanding your production capacity, we tailor our approach to match your circumstances.</p>
+                    <ul>
+                        <li>Access to 50+ specialist lenders</li>
+                        <li>Dedicated account manager for every client</li>
+                        <li>Fast decisions – often within 24 hours</li>
+                        <li>Competitive rates from 4.9% APR</li>
+                        <li>No arrangement fees on selected products</li>
+                        <li>Finance from £5,000 to £10 million+</li>
+                    </ul>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); border-radius: 10px; padding: 40px;">
+                    <h3 style="margin-bottom: 20px;">Quick Eligibility Check</h3>
+                    <p>✓ Trading for 6+ months</p>
+                    <p>✓ UK registered business</p>
+                    <p>✓ Asset value £5,000+</p>
+                    <p style="margin-top: 20px;"><strong>That's it!</strong> Even businesses with less-than-perfect credit can qualify for our specialist finance solutions.</p>
+                    <a href="#contact" class="btn-primary" style="display: inline-block; margin-top: 20px;">Check Your Eligibility</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <div class="container">
+            <div class="section-title">
+                <h2>The AssetFund Advantage</h2>
+                <p>What sets us apart from other finance brokers</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="icon">🎯</div>
+                    <h4>Specialist Expertise</h4>
+                    <p>We focus exclusively on asset finance, giving us unmatched knowledge of the market and lender requirements.</p>
+                </div>
+                <div class="why-item">
+                    <div class="icon">⚡</div>
+                    <h4>Fast Decisions</h4>
+                    <p>Our streamlined process means you get answers quickly. Most applications decided within 24 hours.</p>
+                </div>
+                <div class="why-item">
+                    <div class="icon">🤝</div>
+                    <h4>Personal Service</h4>
+                    <p>Your dedicated account manager guides you through every step, available whenever you need them.</p>
+                </div>
+                <div class="why-item">
+                    <div class="icon">💷</div>
+                    <h4>Best Rates</h4>
+                    <p>Our lender relationships and volume mean we can often secure better rates than going direct.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries -->
+    <section class="industries" id="industries">
+        <div class="container">
+            <div class="section-title">
+                <h2>Industries We Serve</h2>
+                <p>Specialist finance solutions for every sector</p>
+            </div>
+            <div class="industries-grid">
+                <div class="industry-card">
+                    <div class="icon">🏭</div>
+                    <p>Manufacturing</p>
+                </div>
+                <div class="industry-card">
+                    <div class="icon">🚚</div>
+                    <p>Logistics</p>
+                </div>
+                <div class="industry-card">
+                    <div class="icon">🏗️</div>
+                    <p>Construction</p>
+                </div>
+                <div class="industry-card">
+                    <div class="icon">🚜</div>
+                    <p>Agriculture</p>
+                </div>
+                <div class="industry-card">
+                    <div class="icon">💻</div>
+                    <p>Technology</p>
+                </div>
+                <div class="industry-card">
+                    <div class="icon">🏥</div>
+                    <p>Healthcare</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: white;">How It Works</h2>
+                <p style="color: rgba(255,255,255,0.8);">Get funded in four simple steps</p>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Tell Us Your Needs</h4>
+                    <p>Share details about the assets you need to finance and your business situation.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Get Matched</h4>
+                    <p>We search our panel of 50+ lenders to find the best options for your requirements.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Compare & Choose</h4>
+                    <p>Review your options with your dedicated account manager and choose the best fit.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Get Funded</h4>
+                    <p>Complete the paperwork and receive your funds – often within days of approval.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+                <p>Real feedback from businesses we've helped</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"AssetFund secured financing for our new CNC machinery when our bank said no. The process was smooth and the rate was better than expected. Highly recommend."</p>
+                    <div class="testimonial-author">James Robertson</div>
+                    <div class="testimonial-company">MD, Precision Engineering Ltd</div>
+                </div>
+                <div class="testimonial">
+                    <p>"We've financed three vehicle fleets through AssetFund now. Their service is consistent, their rates are competitive, and they understand the logistics sector."</p>
+                    <div class="testimonial-author">Sarah Mitchell</div>
+                    <div class="testimonial-company">Operations Director, Swift Logistics</div>
+                </div>
+                <div class="testimonial">
+                    <p>"As a startup, getting equipment finance seemed impossible until we found AssetFund. They found us a lender willing to work with new businesses. Game changer."</p>
+                    <div class="testimonial-author">David Chen</div>
+                    <div class="testimonial-company">Founder, TechPrint Solutions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources -->
+    <section class="resources" id="resources">
+        <div class="container">
+            <div class="section-title">
+                <h2>Resources & Guides</h2>
+                <p>Expert insights to help you make informed financing decisions</p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div style="background: #1e3a5f; height: 150px; display: flex; align-items: center; justify-content: center; color: white; font-size: 48px;">📚</div>
+                    <div class="resource-card-content">
+                        <h4>Complete Guide to Asset Finance</h4>
+                        <p>Everything you need to know about financing business assets in the UK.</p>
+                        <a href="#">Read Guide →</a>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div style="background: #2d5a87; height: 150px; display: flex; align-items: center; justify-content: center; color: white; font-size: 48px;">📊</div>
+                    <div class="resource-card-content">
+                        <h4>Hire Purchase vs Leasing</h4>
+                        <p>Understand the key differences and which option suits your business best.</p>
+                        <a href="#">Read Guide →</a>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div style="background: #4ecdc4; height: 150px; display: flex; align-items: center; justify-content: center; color: #1e3a5f; font-size: 48px;">💰</div>
+                    <div class="resource-card-content">
+                        <h4>Tax Benefits of Asset Finance</h4>
+                        <p>How to maximise tax advantages when financing business equipment.</p>
+                        <a href="#">Read Guide →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get Your Free Quote</h2>
+                <p>No obligation, no impact on your credit score</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name *" required>
+                    <input type="text" placeholder="Company Name *" required>
+                    <input type="email" placeholder="Email Address *" required>
+                    <input type="tel" placeholder="Phone Number *" required>
+                    <select required>
+                        <option value="">Type of Finance Required *</option>
+                        <option>Equipment Finance</option>
+                        <option>Machinery Finance</option>
+                        <option>Fleet Finance</option>
+                        <option>Hire Purchase</option>
+                        <option>Leasing</option>
+                        <option>Asset Refinancing</option>
+                        <option>Other</option>
+                    </select>
+                    <select required>
+                        <option value="">Approximate Value *</option>
+                        <option>£5,000 - £25,000</option>
+                        <option>£25,000 - £50,000</option>
+                        <option>£50,000 - £100,000</option>
+                        <option>£100,000 - £250,000</option>
+                        <option>£250,000 - £500,000</option>
+                        <option>£500,000+</option>
+                    </select>
+                    <textarea placeholder="Tell us about your requirements..." rows="4"></textarea>
+                    <button type="submit">Get My Free Quote →</button>
+                    <p style="font-size: 12px; color: #666; margin-top: 15px;">By submitting this form, you agree to our privacy policy. We'll never share your details with third parties.</p>
+                </form>
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Prefer to speak to someone? Our team of asset finance specialists are ready to help.</p>
+                    <div class="info-item">
+                        <span style="font-size: 24px;">📞</span>
+                        <div>
+                            <strong>Call Us</strong><br>
+                            0800 123 4567
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span style="font-size: 24px;">📧</span>
+                        <div>
+                            <strong>Email Us</strong><br>
+                            hello@assetfund.co.uk
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span style="font-size: 24px;">🕐</span>
+                        <div>
+                            <strong>Opening Hours</strong><br>
+                            Monday - Friday: 9am - 6pm<br>
+                            Saturday: 10am - 2pm
+                        </div>
+                    </div>
+                    <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-top: 30px;">
+                        <h4 style="color: #1e3a5f; margin-bottom: 10px;">🔒 Your Data is Safe</h4>
+                        <p style="font-size: 14px; color: #666;">We're FCA authorised and take data protection seriously. All information is encrypted and stored securely.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="logo" style="margin-bottom: 20px;">Asset<span>Fund</span></div>
+                    <p style="opacity: 0.8; margin-bottom: 20px;">Specialist asset finance broker helping UK businesses grow through smart financing solutions. Access to 50+ lenders, competitive rates, and expert guidance.</p>
+                    <p style="font-size: 14px; opacity: 0.6;">FCA Authorised & Regulated</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Equipment Finance</a></li>
+                        <li><a href="#">Machinery Finance</a></li>
+                        <li><a href="#">Fleet Finance</a></li>
+                        <li><a href="#">Hire Purchase</a></li>
+                        <li><a href="#">Leasing</a></li>
+                        <li><a href="#">Refinancing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Industries</h4>
+                    <ul>
+                        <li><a href="#">Manufacturing</a></li>
+                        <li><a href="#">Construction</a></li>
+                        <li><a href="#">Logistics</a></li>
+                        <li><a href="#">Agriculture</a></li>
+                        <li><a href="#">Technology</a></li>
+                        <li><a href="#">Healthcare</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 AssetFund.co.uk. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AssetFund - Specialist Asset Finance for UK Businesses</title>
+    <meta name="description" content="AssetFund provides expert asset finance solutions for UK SMEs. Equipment finance, machinery finance, vehicle fleet finance, hire purchase and leasing tailored to your business.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwindcss.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a5f',
+                        secondary: '#2d5a87',
+                        accent: '#4ecdc4',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%); }
+        .hover-lift { transition: transform 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-5px); }
+    </style>
+</head>
+<body class="font-sans text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-primary text-white py-4 fixed w-full top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold">Asset<span class="text-accent">Fund</span></a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#services" class="hover:text-accent transition-colors">Services</a>
+                <a href="#how-it-works" class="hover:text-accent transition-colors">How It Works</a>
+                <a href="#industries" class="hover:text-accent transition-colors">Industries</a>
+                <a href="#resources" class="hover:text-accent transition-colors">Resources</a>
+                <a href="#contact" class="bg-accent text-primary px-6 py-2 rounded-lg font-semibold hover:bg-opacity-90 transition-colors">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="gradient-bg text-white pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                    Smart Asset Finance for Growing UK Businesses
+                </h1>
+                <p class="text-xl mb-8 opacity-90">
+                    Access the equipment, machinery, and vehicles your business needs without depleting working capital. Competitive rates, fast decisions, expert guidance.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-accent text-primary px-8 py-4 rounded-lg font-bold text-center hover:bg-opacity-90 transition-colors">
+                        Get Your Free Quote
+                    </a>
+                    <a href="#services" class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-center hover:bg-white hover:text-primary transition-colors">
+                        Explore Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Bar -->
+    <section class="bg-gray-100 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-primary">£50M+</div>
+                    <div class="text-gray-600">Assets Financed</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-primary">2,500+</div>
+                    <div class="text-gray-600">Businesses Helped</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-primary">98%</div>
+                    <div class="text-gray-600">Approval Rate</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-primary">24hrs</div>
+                    <div class="text-gray-600">Typical Decision</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Our Finance Solutions</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Flexible funding options tailored to your business requirements</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Cards -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
+                    <div class="text-4xl mb-4">🏭</div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Equipment Finance</h3>
+                    <p class="text-gray-600 mb-4">Fund essential equipment purchases without large upfront costs. Spread payments over 1-7 years while using equipment from day one.</p>
+                    <a href="#contact" class="text-accent font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
+                    <div class="text-4xl mb-4">⚙️</div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Machinery Finance</h3>
+                    <p class="text-gray-600 mb-4">Specialist financing for manufacturing machinery, CNC equipment, production lines, and industrial equipment of all types.</p>
+                    <a href="#contact" class="text-accent font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
+                    <div class="text-4xl mb-4">🚛</div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Fleet Finance</h3>
+                    <p class="text-gray-600 mb-4">Build or expand your vehicle fleet with competitive finance packages. Cars, vans, HGVs, and specialist vehicles covered.</p>
+                    <a href="#contact" class="text-accent font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
+                    <div class="text-4xl mb-4">📋</div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Hire Purchase</h3>
+                    <p class="text-gray-600 mb-4">Own your assets outright at the end of the agreement. Fixed monthly payments with optional balloon payment flexibility.</p>
+                    <a href="#contact" class="text-accent font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
+                    <div class="text-4xl mb-4">🔄</div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Leasing Solutions</h3>
+                    <p class="text-gray-600 mb-4">Operating and finance leases to suit your business model. Keep equipment up-to-date with flexible upgrade options.</p>
+                    <a href="#contact" class="text-accent font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
+                    <div class="text-4xl mb-4">💰</div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Asset Refinancing</h3>
+                    <p class="text-gray-600 mb-4">Release capital tied up in existing assets. Use owned equipment as security to fund business growth and opportunities.</p>
+                    <a href="#contact" class="text-accent font-semibold hover:underline">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">How It Works</h2>
+                <p class="text-xl opacity-90">Get funded in four simple steps</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent text-primary rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+                    <h3 class="font-bold text-lg mb-2">Tell Us Your Needs</h3>
+                    <p class="opacity-80">Share details about the assets you need and your business situation.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent text-primary rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+                    <h3 class="font-bold text-lg mb-2">Get Matched</h3>
+                    <p class="opacity-80">We search our panel of 50+ lenders to find the best options.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent text-primary rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+                    <h3 class="font-bold text-lg mb-2">Compare & Choose</h3>
+                    <p class="opacity-80">Review options with your account manager and choose the best fit.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent text-primary rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">4</div>
+                    <h3 class="font-bold text-lg mb-2">Get Funded</h3>
+                    <p class="opacity-80">Complete paperwork and receive funds—often within days.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries -->
+    <section id="industries" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Industries We Serve</h2>
+                <p class="text-xl text-gray-600">Specialist finance solutions for every sector</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div class="bg-white p-6 rounded-xl text-center hover:bg-primary hover:text-white transition-colors cursor-pointer">
+                    <div class="text-3xl mb-2">🏭</div>
+                    <div class="font-semibold">Manufacturing</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center hover:bg-primary hover:text-white transition-colors cursor-pointer">
+                    <div class="text-3xl mb-2">🚚</div>
+                    <div class="font-semibold">Logistics</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center hover:bg-primary hover:text-white transition-colors cursor-pointer">
+                    <div class="text-3xl mb-2">🏗️</div>
+                    <div class="font-semibold">Construction</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center hover:bg-primary hover:text-white transition-colors cursor-pointer">
+                    <div class="text-3xl mb-2">🚜</div>
+                    <div class="font-semibold">Agriculture</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center hover:bg-primary hover:text-white transition-colors cursor-pointer">
+                    <div class="text-3xl mb-2">💻</div>
+                    <div class="font-semibold">Technology</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl text-center hover:bg-primary hover:text-white transition-colors cursor-pointer">
+                    <div class="text-3xl mb-2">🏥</div>
+                    <div class="font-semibold">Healthcare</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6">Why Partner with AssetFund?</h2>
+                    <p class="text-gray-600 mb-6">We're a specialist asset finance broker dedicated to helping UK businesses grow through smart financing solutions.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="text-accent font-bold">✓</span>
+                            <span><strong>Access to 50+ specialist lenders</strong> — We find the right fit for your situation</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-accent font-bold">✓</span>
+                            <span><strong>Dedicated account manager</strong> — Personal service from start to finish</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-accent font-bold">✓</span>
+                            <span><strong>Fast decisions</strong> — Often within 24 hours</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-accent font-bold">✓</span>
+                            <span><strong>Competitive rates</strong> — From 4.9% APR</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-accent font-bold">✓</span>
+                            <span><strong>Finance from £5,000 to £10 million+</strong></span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-gray-100 rounded-2xl p-8">
+                    <h3 class="text-xl font-bold text-primary mb-4">Quick Eligibility Check</h3>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-500">✓</span> Trading for 6+ months
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-500">✓</span> UK registered business
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-500">✓</span> Asset value £5,000+
+                        </li>
+                    </ul>
+                    <p class="text-gray-600 mb-6">That's it! Even businesses with less-than-perfect credit can qualify for our specialist finance solutions.</p>
+                    <a href="#contact" class="bg-primary text-white px-6 py-3 rounded-lg font-semibold inline-block hover:bg-secondary transition-colors">
+                        Check Your Eligibility
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources -->
+    <section id="resources" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Resources & Guides</h2>
+                <p class="text-xl text-gray-600">Expert insights to help you make informed decisions</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="h-40 bg-primary flex items-center justify-center text-white text-5xl">📚</div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-primary mb-2">Complete Guide to Asset Finance</h3>
+                        <p class="text-gray-600 mb-4">Everything you need to know about financing business assets in the UK.</p>
+                        <a href="#" class="text-accent font-semibold hover:underline">Read Guide →</a>
+                    </div>
+                </article>
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="h-40 bg-secondary flex items-center justify-center text-white text-5xl">📊</div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-primary mb-2">Hire Purchase vs Leasing</h3>
+                        <p class="text-gray-600 mb-4">Understand the key differences and which option suits your business.</p>
+                        <a href="#" class="text-accent font-semibold hover:underline">Read Guide →</a>
+                    </div>
+                </article>
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="h-40 bg-accent flex items-center justify-center text-primary text-5xl">💰</div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-primary mb-2">Tax Benefits of Asset Finance</h3>
+                        <p class="text-gray-600 mb-4">How to maximise tax advantages when financing business equipment.</p>
+                        <a href="#" class="text-accent font-semibold hover:underline">Read Guide →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Get Your Free Quote</h2>
+                    <p class="text-xl text-gray-600">No obligation, no impact on your credit score</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <form class="space-y-4">
+                            <input type="text" placeholder="Your Name *" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-accent focus:ring-2 focus:ring-accent focus:ring-opacity-50 outline-none transition">
+                            <input type="text" placeholder="Company Name *" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-accent focus:ring-2 focus:ring-accent focus:ring-opacity-50 outline-none transition">
+                            <input type="email" placeholder="Email Address *" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-accent focus:ring-2 focus:ring-accent focus:ring-opacity-50 outline-none transition">
+                            <input type="tel" placeholder="Phone Number *" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-accent focus:ring-2 focus:ring-accent focus:ring-opacity-50 outline-none transition">
+                            <select required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-accent focus:ring-2 focus:ring-accent focus:ring-opacity-50 outline-none transition">
+                                <option value="">Type of Finance Required *</option>
+                                <option>Equipment Finance</option>
+                                <option>Machinery Finance</option>
+                                <option>Fleet Finance</option>
+                                <option>Hire Purchase</option>
+                                <option>Leasing</option>
+                                <option>Asset Refinancing</option>
+                                <option>Other</option>
+                            </select>
+                            <select required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-accent focus:ring-2 focus:ring-accent focus:ring-opacity-50 outline-none transition">
+                                <option value="">Approximate Value *</option>
+                                <option>£5,000 - £25,000</option>
+                                <option>£25,000 - £50,000</option>
+                                <option>£50,000 - £100,000</option>
+                                <option>£100,000 - £250,000</option>
+                                <option>£250,000 - £500,000</option>
+                                <option>£500,000+</option>
+                            </select>
+                            <textarea placeholder="Tell us about your requirements..." rows="3" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-accent focus:ring-2 focus:ring-accent focus:ring-opacity-50 outline-none transition"></textarea>
+                            <button type="submit" class="w-full bg-primary text-white py-4 rounded-lg font-bold hover:bg-secondary transition-colors">
+                                Get My Free Quote →
+                            </button>
+                        </form>
+                        <p class="text-sm text-gray-500 mt-4">By submitting, you agree to our privacy policy. We'll never share your details.</p>
+                    </div>
+                    <div class="space-y-6">
+                        <h3 class="text-xl font-bold text-primary">Get in Touch</h3>
+                        <p class="text-gray-600">Prefer to speak to someone? Our asset finance specialists are ready to help.</p>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4">
+                                <span class="text-2xl">📞</span>
+                                <div>
+                                    <div class="font-semibold">Call Us</div>
+                                    <div class="text-primary font-bold">0800 123 4567</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span class="text-2xl">📧</span>
+                                <div>
+                                    <div class="font-semibold">Email Us</div>
+                                    <div class="text-primary font-bold">hello@assetfund.co.uk</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span class="text-2xl">🕐</span>
+                                <div>
+                                    <div class="font-semibold">Opening Hours</div>
+                                    <div>Mon-Fri: 9am-6pm | Sat: 10am-2pm</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-100 p-6 rounded-xl">
+                            <div class="font-bold text-primary mb-2">🔒 Your Data is Safe</div>
+                            <p class="text-sm text-gray-600">We're FCA authorised and take data protection seriously. All information is encrypted and stored securely.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="text-2xl font-bold mb-4">Asset<span class="text-accent">Fund</span></div>
+                    <p class="opacity-80 mb-4">Specialist asset finance broker helping UK businesses grow through smart financing solutions.</p>
+                    <p class="text-sm opacity-60">FCA Authorised & Regulated</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-accent mb-4">Services</h4>
+                    <ul class="space-y-2 opacity-80">
+                        <li><a href="#" class="hover:text-accent transition-colors">Equipment Finance</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Machinery Finance</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Fleet Finance</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Hire Purchase</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Leasing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-accent mb-4">Industries</h4>
+                    <ul class="space-y-2 opacity-80">
+                        <li><a href="#" class="hover:text-accent transition-colors">Manufacturing</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Construction</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Logistics</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Agriculture</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Technology</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-accent mb-4">Company</h4>
+                    <ul class="space-y-2 opacity-80">
+                        <li><a href="#" class="hover:text-accent transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Resources</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white border-opacity-20 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="opacity-60">© 2024 AssetFund.co.uk. All rights reserved.</p>
+                <div class="flex gap-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-accent transition-colors">LinkedIn</a>
+                    <a href="#" class="hover:text-accent transition-colors">Twitter</a>
+                    <a href="#" class="hover:text-accent transition-colors">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
